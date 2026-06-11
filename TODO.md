@@ -1,0 +1,13 @@
+- [x] Inspect current frontend code paths for Anthropic API calls and where the missing API key message is generated
+- [x] Define fix approach: use backend proxy so no key is exposed in the browser
+- [x] Update `index.html` JS to call `/api/chat` instead of Anthropic directly
+- [x] Create backend proxy (`server.js`) and `package.json`
+- [x] Test backend health endpoint
+- [x] Fix invalid model name and add backend logging
+- [x] Ensure frontend sends correct model name and valid message alternating sequence
+- [x] Added role validation in backend to handle invalid slice indices
+- [x] Serve frontend from Express to prevent port/CORS mismatches
+- [x] Set up environment variable support via dotenv
+- [x] Use node-fetch@2 explicitly for stability against 501 errors
+- [x] Added raw body logging to diagnose 501/proxy errors
+- [x] Run `npm install` and test full chat flow at http://localhost:3000
